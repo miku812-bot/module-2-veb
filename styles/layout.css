@@ -1,0 +1,197 @@
+@media (max-width: 900px) and (min-width: 601px) {
+  .intro-copy {
+    min-height: 545px;
+  }
+
+  .title {
+    font-size: 11.25vw;
+  }
+
+  .grade-mark {
+    min-height: 290px;
+  }
+
+  .grades {
+    min-height: 290px;
+  }
+
+  .grade-copy {
+    padding-bottom: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --gutter: 17px;
+    --line: 1px solid var(--ink);
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-copy {
+    min-height: 0;
+    padding: 12px var(--gutter) 18px;
+  }
+
+  .title {
+    font-size: min(18.5vw, 110px);
+    line-height: 0.8;
+  }
+
+  .intro-note {
+    margin-top: 27px;
+    font-size: 16px;
+  }
+
+  .intro-art {
+    border-left: 0;
+    border-top: var(--line);
+    min-height: min(112vw, 535px);
+    padding: 17px var(--gutter);
+  }
+
+  .knot {
+    width: 83%;
+  }
+
+  .link {
+    border-width: clamp(24px, 7vw, 45px);
+  }
+
+  .knot-label {
+    font-size: clamp(30px, 8vw, 45px);
+  }
+
+  .art-caption {
+    font-size: 16px;
+  }
+
+  .asterisk {
+    font-size: 43px;
+  }
+
+  .grades {
+    grid-template-columns: 0.8fr 1.2fr;
+    min-height: 230px;
+  }
+
+  .grade-mark {
+    min-height: 230px;
+  }
+
+  .grade-five {
+    font-size: clamp(155px, 40vw, 235px);
+  }
+
+  .grade-copy {
+    padding: 12px 12px 20px;
+    gap: 16px;
+  }
+
+  .grade-side {
+    font-size: 10px;
+  }
+
+  .grade-copy h2 {
+    font-size: clamp(24px, 6.55vw, 39px);
+    line-height: 1;
+    letter-spacing: -0.06em;
+  }
+
+  .grade-cross {
+    height: 8px;
+  }
+
+  .strip {
+    padding: 9px 0;
+  }
+
+  .strip-motion {
+    font-size: 23px;
+  }
+
+  .wholes {
+    padding-top: 20px;
+  }
+
+  .wholes-head {
+    gap: 8px;
+    align-items: end;
+  }
+
+  .wholes-head h2,
+  .wholes-head > span {
+    font-size: clamp(21px, 5.5vw, 35px);
+    letter-spacing: -0.045em;
+  }
+
+  .equation {
+    min-height: 240px;
+    grid-template-columns: 1fr 30px 1fr;
+  }
+
+  .shape {
+    width: 96%;
+    font-size: 20vw;
+  }
+
+  .shape-other {
+    width: 93%;
+    font-size: 15.5vw;
+  }
+
+  .plus {
+    font-size: 39px;
+  }
+
+  .end {
+    min-height: 420px;
+  }
+
+  .end h2 {
+    font-size: clamp(70px, 20.2vw, 116px);
+  }
+
+  .end-art {
+    width: 90%;
+    height: 57%;
+    bottom: -9%;
+    right: -13%;
+  }
+
+  .footer {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 340px) {
+  :root {
+    --gutter: 12px;
+  }
+
+  .title {
+    font-size: 18.3vw;
+  }
+
+  .grade-copy h2 {
+    font-size: 6.4vw;
+  }
+
+  .grade-side {
+    font-size: 9px;
+  }
+
+  .wholes-head h2,
+  .wholes-head > span {
+    font-size: 5.4vw;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
